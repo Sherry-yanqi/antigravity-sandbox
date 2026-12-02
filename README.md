@@ -10,3 +10,8 @@
 - 合入 `main` 必须经过 Pull Request；禁止直推、强推或删除 `main`。
 
 本仓库不是生产环境。
+
+## 代理入口
+
+- 行为约束见 [AGENTS.md](AGENTS.md)。
+- 首个试点任务见 [docs/pilot-task-01.md](docs/pilot-task-01.md)。
